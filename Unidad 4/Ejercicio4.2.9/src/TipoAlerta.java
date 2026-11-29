@@ -1,0 +1,3 @@
+public enum TipoAlerta {
+    CPU_ALTA, MEMORIA_INSUFICIENTE, FALLO_DISCO
+}
